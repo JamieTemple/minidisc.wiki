@@ -17,7 +17,11 @@ set of ’sensible’ default configuration options that will allow most users t
 
 ## System requirements
 
-* RISC OS 3.10 or newer
+* RISC OS version 3.10 or greater
+
+* Window Manager version 3.98 or greater
+
+* 32bit System Components
 
 * New ’!Boot’ sequence
 
@@ -117,12 +121,3 @@ At this time, those options unimplemented are:
 * Printers
 * Memoriser
 * Trash can
-
-### Finding out more about configuring MiniDisc
-This guide has been designed to cover the vast majority of ways in which you can configure MiniDisc. Further
-technical information, including configuration file formats, and some of the more obscure ways in which MiniDisc
-may be customised should be available on-line via the main MiniDisc website at:
-
-http://minidisc.iconbar.com
-
-
