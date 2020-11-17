@@ -12,9 +12,7 @@ case. Granted, there are a vast number of configuration options available to you
 every RISC OS user I have ever come across seems to want MiniDisc to operate differently. I have attempted to build a
 set of ’sensible’ default configuration options that will allow most users to run MiniDisc ’out-of-the-box’ without problems.
 
-# Getting started
-
-## System requirements
+# System requirements
 
 * RISC OS version 3.10 or greater
 
@@ -36,7 +34,7 @@ programs use a different URL protocol. For MiniDisc to interact properly with th
 download Iain Truskett’s URIConv program from:
 http://koschei.midnightrealm.org/code/riscos/
 
-## Installation
+# Installation
 
 Copy the ’!MiniDisc’ application directory out of the archive to an appropriate location on your hard-disc.
 
@@ -48,7 +46,7 @@ For subscribers to the RISC OS 4 ’Select’ scheme, MiniDisc is distributed wi
 To install the MiniDisc configuration tool, open the Select subdirectory within the MiniDisc distribution archive, run
 Configure, then drag the application !MDSetup to the main Configure window
 
-## Running MiniDisc
+# Running MiniDisc
 
 If you have not installed MiniDisc to run as a part of your ’Boot’ sequence, then this is as
 simple as opening a filer window for the directory that you installed MiniDisc into, and
